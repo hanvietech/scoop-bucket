@@ -1,5 +1,5 @@
 {
-    "version": "0.5.28",
+    "version": "0.5.29",
     "description": "Source code security scanner that runs on the developer PC",
     "homepage": "https://jikimi.hanvietech.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://jikimi.hanvietech.com/releases/cli/0.5.28/windows-amd64/jikimi.exe",
-            "hash": "5e3d0c9fe3f571f1a40886e09b4e10cc22426c8dd1d66ad52a10a6b2ec3a57a8"
+            "url": "https://jikimi.hanvietech.com/releases/cli/0.5.29/windows-amd64/jikimi.exe",
+            "hash": "5ecb4357f45abf074d3cb0190b665ed44ce8817d88cd98bc7edadeab7eaebed9"
         }
     },
     "bin": "jikimi.exe"
